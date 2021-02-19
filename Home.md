@@ -42,6 +42,26 @@ order by changetime desc
 
 file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Enable-DistributionPointMCC-2.PNG
 
+**Invoke-CMDataDiscoveryRecord**
+
+The Script itself is straight forward. It uses a couple of functions:
+
+Load-CMMessagingDLL:
+Starting with MECM 2006 each Client Installation already has the Messaging.dll
+
+Get-CMMessagingParams:
+Here we gather a couple of Information which are necessary to create a successful Messaging-Request.
+The Return Type is a Hashtable.
+
+Invoke-CMDataDiscoveryMessage:
+Here we call the CM-Messaging.dll fill up the Properties from the Function Get-CMMessagingParams.
+After calling the Discovery-Method on the Object we get the Information - this will be returned. We also send the Message to the MP
+
+![](file:///C:/Temp/Github/Invoke-CMDataDiscoveryRecord.PNG)
+
+Call inside Powershell ISE give us the possiblity to navigate and browse the Object:
+
+![](file:///C:/Temp/Github/Invoke-CMDataDiscoveryRecord-2.PNG)
 
 
 
