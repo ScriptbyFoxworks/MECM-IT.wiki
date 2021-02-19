@@ -8,6 +8,40 @@ The Return will give us back DP's which has the Content based on the Boundary-Gr
 file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Get-CMContentLocationRequest.PNG
 
 
+**Enable-DistributionPointMCC.ps1**
+
+The Microsoft Connected Cache (MCC) is implemented by the SiteControlFile. At the Moment there is no direct Provider to configure this by a WMI-Method or PowerShell-CmdLet.
+
+Through SQL you can look at the Properties of the System-Resource:
+
+select Props from vSMS_SC_SysResUse_SDK where RoleName = N'SMS Distribution Point' and ServerName = N'DP01.FOXWORKS.INTERNAL'
+
+Properties:
+
+  <Property Name="Flags" Value1="" Value2="" Value3="4" />
+  <Property Name="LEDBATEnabled" Value1="" Value2="" Value3="1" />
+  <Property Name="DoincEnabled" Value1="" Value2="" Value3="1" />
+  <Property Name="DistributeOnDemand" Value1="" Value2="" Value3="0" />
+  <Property Name="LocalDriveDOINC" Value1="Automatic" Value2="" Value3="0" />
+  <Property Name="DiskSpaceDOINC" Value1="GB" Value2="" Value3="90" />
+  <Property Name="RetainDOINCCache" Value1="" Value2="" Value3="0" />
+  <Property Name="AgreeDOINCLicense" Value1="" Value2="" Value3="1" />
+  <Property Name="MaintenanceMode" Value2="Jul  6 2020  8:51AM" Value3="0" />
+
+The Flags - Property is activating (Value 4) or deactivating (Value 0) the MCC-Installation
+
+file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Enable-DistributionPointMCC-1.PNG
+
+
+In the SMSProvider.log you will see that a Instance-Change occured on the SMS_SC_SysResList
+
+select top 1000 * from SCCM_Audit 
+where TableName = N'SC_SysResUse_Property'
+and By_Component = N'SMS Provider'
+order by changetime desc
+
+file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Enable-DistributionPointMCC-2.PNG
+
 
 
 
