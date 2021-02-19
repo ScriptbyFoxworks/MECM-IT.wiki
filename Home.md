@@ -5,7 +5,7 @@
 Based on the PackageID and Version or ContentID we will create a Content-Location-Request to the Management Point
 The Return will give us back DP's which has the Content based on the Boundary-Groups and SuperPeers:
 
-![Get-CMContentLocationRequest-1](file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Get-CMContentLocationRequest.PNG)
+![Get-CMContentLocationRequest](https://user-images.githubusercontent.com/79326367/108549932-2399d880-72ee-11eb-86c3-97092e85c0dd.PNG)
 
 
 ## **Enable-DistributionPointMCC.ps1**
@@ -30,7 +30,7 @@ Properties:
 
 The Flags - Property is activating (Value 4) or deactivating (Value 0) the MCC-Installation
 
-![Enable-CMDistributionPointMCC-1](file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Enable-DistributionPointMCC-1.PNG)
+![Enable-DistributionPointMCC-1](https://user-images.githubusercontent.com/79326367/108549891-154bbc80-72ee-11eb-8bb5-a6f55f930f7d.PNG)
 
 
 In the SMSProvider.log you will see that a Instance-Change occured on the SMS_SC_SysResList
@@ -40,7 +40,7 @@ where TableName = N'SC_SysResUse_Property'
 and By_Component = N'SMS Provider'
 order by changetime desc
 
-![Enable-CMDistributionPointMCC-2](file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Enable-DistributionPointMCC-2.PNG)
+![Enable-DistributionPointMCC-2](https://user-images.githubusercontent.com/79326367/108549912-1aa90700-72ee-11eb-9987-8e13d30b4efc.PNG)
 
 ## **Invoke-CMDataDiscoveryRecord**
 
@@ -57,11 +57,11 @@ Invoke-CMDataDiscoveryMessage:
 Here we call the CM-Messaging.dll fill up the Properties from the Function Get-CMMessagingParams.
 After calling the Discovery-Method on the Object we get the Information - this will be returned. We also send the Message to the MP
 
-![Invoke-CMDataDiscoveryRecord-1](file:///C:/Temp/Github/Invoke-CMDataDiscoveryRecord.PNG)
+![Invoke-CMDataDiscoveryRecord](https://user-images.githubusercontent.com/79326367/108549805-f9e0b180-72ed-11eb-8871-b92ae5780db7.PNG)
 
 Call inside Powershell ISE give us the possiblity to navigate and browse the Object:
 
-![Invoke-CMDataDiscoveryRecord-2](file:///C:/Temp/Github/Invoke-CMDataDiscoveryRecord-2.PNG)
+![Invoke-CMDataDiscoveryRecord-2](https://user-images.githubusercontent.com/79326367/108549838-0402b000-72ee-11eb-86c9-c2f6deb5b33e.PNG)
 
 
 
