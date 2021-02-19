@@ -57,11 +57,11 @@ Invoke-CMDataDiscoveryMessage:
 Here we call the CM-Messaging.dll fill up the Properties from the Function Get-CMMessagingParams.
 After calling the Discovery-Method on the Object we get the Information - this will be returned. We also send the Message to the MP
 
-![](file:///C:/Temp/Github/Invoke-CMDataDiscoveryRecord.PNG)
+![Invoke-CMDataDiscoveryRecord-1](file:///C:/Temp/Github/Invoke-CMDataDiscoveryRecord.PNG)
 
 Call inside Powershell ISE give us the possiblity to navigate and browse the Object:
 
-![](file:///C:/Temp/Github/Invoke-CMDataDiscoveryRecord-2.PNG)
+![Invoke-CMDataDiscoveryRecord-2](file:///C:/Temp/Github/Invoke-CMDataDiscoveryRecord-2.PNG)
 
 
 
