@@ -1,14 +1,14 @@
-Welcome to the MECM-IT wiki!
+# Welcome to the MECM-IT wiki!
 
-**Get-CMContentLocationRequest.ps1**
+## **Get-CMContentLocationRequest.ps1**
 
 Based on the PackageID and Version or ContentID we will create a Content-Location-Request to the Management Point
 The Return will give us back DP's which has the Content based on the Boundary-Groups and SuperPeers:
 
-file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Get-CMContentLocationRequest.PNG
+![Get-CMContentLocationRequest-1](file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Get-CMContentLocationRequest.PNG)
 
 
-**Enable-DistributionPointMCC.ps1**
+## **Enable-DistributionPointMCC.ps1**
 
 The Microsoft Connected Cache (MCC) is implemented by the SiteControlFile. At the Moment there is no direct Provider to configure this by a WMI-Method or PowerShell-CmdLet.
 
@@ -30,7 +30,7 @@ Properties:
 
 The Flags - Property is activating (Value 4) or deactivating (Value 0) the MCC-Installation
 
-file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Enable-DistributionPointMCC-1.PNG
+![Enable-CMDistributionPointMCC-1](file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Enable-DistributionPointMCC-1.PNG)
 
 
 In the SMSProvider.log you will see that a Instance-Change occured on the SMS_SC_SysResList
@@ -40,9 +40,9 @@ where TableName = N'SC_SysResUse_Property'
 and By_Component = N'SMS Provider'
 order by changetime desc
 
-file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Enable-DistributionPointMCC-2.PNG
+![Enable-CMDistributionPointMCC-2](file:///C:/Users/hefuchs/OneDrive%20-%20Microsoft/Pictures/GitHub/Enable-DistributionPointMCC-2.PNG)
 
-**Invoke-CMDataDiscoveryRecord**
+## **Invoke-CMDataDiscoveryRecord**
 
 The Script itself is straight forward. It uses a couple of functions:
 
