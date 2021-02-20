@@ -63,6 +63,8 @@ Call inside Powershell ISE give us the possiblity to navigate and browse the Obj
 
 ![Invoke-CMDataDiscoveryRecord-2](https://user-images.githubusercontent.com/79326367/108549838-0402b000-72ee-11eb-86c9-c2f6deb5b33e.PNG)
 
+## **Get-CMPackageFlags.ps1**
 
+This is a little Help-Function to get the PackageFlags - the return is a Hashtable:
 
 
