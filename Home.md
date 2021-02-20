@@ -67,4 +67,8 @@ Call inside Powershell ISE give us the possiblity to navigate and browse the Obj
 
 This is a little Help-Function to get the PackageFlags - the return is a Hashtable:
 
+![Get-CMPackageFlags-1](https://user-images.githubusercontent.com/79326367/108600551-0cafc080-7398-11eb-9188-8cb2381a3d78.PNG)
+
+
+
 
