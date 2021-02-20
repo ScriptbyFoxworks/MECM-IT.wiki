@@ -69,6 +69,10 @@ This is a little Help-Function to get the PackageFlags - the return is a Hashtab
 
 ![Get-CMPackageFlags-1](https://user-images.githubusercontent.com/79326367/108600551-0cafc080-7398-11eb-9188-8cb2381a3d78.PNG)
 
+## **Get-CMProgramFlags.ps1**
 
+Help-Function to get the ProgramFlags back:
+
+![Get-CMProgramFlags-1](https://user-images.githubusercontent.com/79326367/108600782-5947cb80-7399-11eb-93f9-142685eb58b4.PNG)
 
 
