@@ -97,9 +97,9 @@ BIT-Comparision is used to gather this Information - The Information is retuned 
 
 ## **Set-CMAppDeploymentOfferFlags**
 
-This Function will set ApplicationDeployment OfferFlags based on the Switches 
-The Input must be the AssignmentUniqueID from SMS_DeploymentSummary WMI-Classes
-Only if the BIT-Comparision find a mismatch if the Input the Flag will be set. Already existing Flags will not be touched.
+This Function will set ApplicationDeployment OfferFlags based on the Switches .
+The Input must be the AssignmentUniqueID from SMS_DeploymentSummary WMI-Classes.
+Only if the BIT-Comparision find a mismatch the Input the Flag will be set. Already existing Flags will not be touched.
 
 ![Set-CMAppDeploymentOfferFlags-1](https://user-images.githubusercontent.com/79326367/108622552-d9257280-7439-11eb-9cde-61ca0be6e81a.PNG)
 
