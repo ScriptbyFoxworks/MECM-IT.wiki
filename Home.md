@@ -81,5 +81,16 @@ Help-function to get DPLocalityFlags back:
 
 ![Get-CMDPLocalityFlags-1](https://user-images.githubusercontent.com/79326367/108621866-9792c880-7435-11eb-96c6-24d502dea707.PNG)
 
+## **Get-CMAppDeploymentOfferFlags.ps1**
+
+Get Deployment-OfferFlags for an Application.
+The Input must be the OfferFlags from SMS_DeploymentSummary WMI-Classes
+BIT-Comparision is used to gather this Information - The Information is retuned as Array
+
+![Get-CMAppDeploymentOfferFlags](https://user-images.githubusercontent.com/79326367/108622220-8cd93300-7437-11eb-8363-a7206c5f89b5.PNG)
+
+
+
+
 
 
