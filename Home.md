@@ -75,4 +75,11 @@ Help-Function to get the ProgramFlags back:
 
 ![Get-CMProgramFlags-1](https://user-images.githubusercontent.com/79326367/108600782-5947cb80-7399-11eb-93f9-142685eb58b4.PNG)
 
+## **Get-CMDPLocalityFlags.ps1**
+
+Help-function to get DPLocalityFlags back:
+
+![Get-CMDPLocalityFlags-1](https://user-images.githubusercontent.com/79326367/108621866-9792c880-7435-11eb-96c6-24d502dea707.PNG)
+
+
 
