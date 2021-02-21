@@ -86,6 +86,12 @@ Help-function to get DPLocalityFlags back:
 Get Deployment-OfferFlags for an Application.
 The Input must be the OfferFlags from SMS_DeploymentSummary WMI-Classes
 BIT-Comparision is used to gather this Information - The Information is retuned as Array
+'PREDEPLOY' = 1
+'ONDEMAND' = 2
+'ENABLEPROCESSTERMINATION' = 4
+'ALLOWUSERSTOREPAIRAPP' = 8
+'RELATIVESCHEDULE' = 16
+'HIGHIMPACTDEPLOYMENT' = 32 
 
 ![Get-CMAppDeploymentOfferFlags](https://user-images.githubusercontent.com/79326367/108622220-8cd93300-7437-11eb-8363-a7206c5f89b5.PNG)
 
