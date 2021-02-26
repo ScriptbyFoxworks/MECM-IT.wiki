@@ -165,3 +165,13 @@ This Function will trigger the ClientSDK to install Updates (including FeatureUp
 
 ![Start-CMSoftwareUpdates-1](https://user-images.githubusercontent.com/79326367/109323663-00be7580-7854-11eb-9173-af76dfb19d40.PNG)
 
+## **Set-CMApplicationBehavior.ps1**
+
+This Function will help you to set or to clear the Process Check List (Install Behavior) for all DeploymentTypes of an Application.
+Installed ConfigMgr-Console, ConfigMgr-Drive must be loaded
+
+   Set-ApplicationInstallBehavior -ApplicationName CMTrace -Executable Dummy3.exe -ExeInfo 'Dummy App3' -Verbose
+   Set-ApplicationInstallBehavior -ApplicationName CMTrace -Clear -Verbose
+
+![Set-CMApplicationBehavior-1](https://user-images.githubusercontent.com/79326367/109325645-762b4580-7856-11eb-899d-2a94a08d08e1.PNG)
+![Set-CMApplicationBehavior-2](https://user-images.githubusercontent.com/79326367/109325650-79263600-7856-11eb-9348-239d4cee42cb.PNG)
