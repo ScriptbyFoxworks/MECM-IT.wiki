@@ -133,3 +133,10 @@ Another example how you can modify the Serialized Object.  This Function will ch
 ![Set-DeploymentTypeLogonRequirement-1](https://user-images.githubusercontent.com/79326367/109290252-aa3b4200-7827-11eb-99fc-b4c5afee3601.PNG)
 ![Set-DeploymentTypeLogonRequirement-2](https://user-images.githubusercontent.com/79326367/109290266-adcec900-7827-11eb-8fb2-b78652561e9c.PNG)
 
+## **Set-CMApplicationRepairCmd.ps1**
+
+This Function will get the Serialized CMApplication-Object and add/modify the Property RepairCommandline
+
+![Set-CMApplicationRepairCmd-1](https://user-images.githubusercontent.com/79326367/109304917-4459b500-783d-11eb-9b17-d1aef3dcd141.PNG)
+![Set-CMApplicationRepairCmd-2](https://user-images.githubusercontent.com/79326367/109304932-491e6900-783d-11eb-8b36-f4716f6a0b21.PNG)
+
