@@ -109,6 +109,8 @@ Only if the BIT-Comparision find a mismatch the Input the Flag will be set. Alre
 
 This little Function is using the system.security.accesscontrol.filesecurity Object to Set or Reapply NTFS-Permission to a File. The FilePath will be validated in the Paramblock. The UserObjectname-Parameter must be in the Format DOMAIN\USERNAME or BuiltIn NT AUTHORITY\SYSTEM.
 
+![Set-FileACLPerm-1](https://user-images.githubusercontent.com/79326367/109276630-8ae7e900-7816-11eb-94fa-893484ed49f1.PNG)
+
 
 
 
