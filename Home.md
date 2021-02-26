@@ -136,7 +136,15 @@ Another example how you can modify the Serialized Object.  This Function will ch
 ## **Set-CMApplicationRepairCmd.ps1**
 
 This Function will get the Serialized CMApplication-Object and add/modify the Property RepairCommandline
+Set-CMApplicationRepairCmd -CMApplicationName 'CMTrace' -RepairCmdLine "cmd.exe /c Test by PS" -Verbose
 
 ![Set-CMApplicationRepairCmd-1](https://user-images.githubusercontent.com/79326367/109304917-4459b500-783d-11eb-9b17-d1aef3dcd141.PNG)
 ![Set-CMApplicationRepairCmd-2](https://user-images.githubusercontent.com/79326367/109304932-491e6900-783d-11eb-8b36-f4716f6a0b21.PNG)
+
+## **Clear-CMApplicationRepairCmd.ps1**
+
+This Function will get the Serialized CMApplication-Object and clear the Property RepairCommandline for each DeploymentType.
+Clear-CMApplicationRepairCmd -CMApplicationName 'CMTrace' -Verbose
+
+![Clear-CMApplicationRepairCmd-1](https://user-images.githubusercontent.com/79326367/109305416-f6917c80-783d-11eb-9d67-96f56397545e.PNG)
 
