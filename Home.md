@@ -175,3 +175,13 @@ Installed ConfigMgr-Console, ConfigMgr-Drive must be loaded
 
 ![Set-CMApplicationBehavior-1](https://user-images.githubusercontent.com/79326367/109325645-762b4580-7856-11eb-899d-2a94a08d08e1.PNG)
 ![Set-CMApplicationBehavior-2](https://user-images.githubusercontent.com/79326367/109325650-79263600-7856-11eb-9348-239d4cee42cb.PNG)
+
+## **Get-CollectionMemberships.ps1**
+
+This Function will grab the Collection-Memberships of a CMDevice. The Result is stored in a HashTable and will be returned in a GridView.
+Get-Collectionmemberships -SiteCode 'FOX' -SiteServer 'CM01.FOXWORKS.INTERNAL' -Hostname 'WS01' -Verbose
+
+![Get-CollectionMemberships-1](https://user-images.githubusercontent.com/79326367/109326811-eb4b4a80-7857-11eb-8bbe-0dff6d88fdf2.PNG)
+![Get-CollectionMemberships-2](https://user-images.githubusercontent.com/79326367/109326819-edada480-7857-11eb-87ff-f9b3535325a3.PNG)
+
+
