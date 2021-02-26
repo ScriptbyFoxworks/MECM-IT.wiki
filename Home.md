@@ -105,6 +105,9 @@ Only if the BIT-Comparision find a mismatch the Input the Flag will be set. Alre
 
 ![Set-CMAppDeploymentOfferFlags-2](https://user-images.githubusercontent.com/79326367/108622555-ddea2680-7439-11eb-9e46-bf48a2d19b46.PNG)
 
+## **Set-FileACLPerm.ps1**
+
+This little Function is using the system.security.accesscontrol.filesecurity Object to Set or Reapply NTFS-Permission to a File. The FilePath will be validated in the Paramblock. The UserObjectname-Parameter must be in the Format DOMAIN\USERNAME or BuiltIn NT AUTHORITY\SYSTEM.
 
 
 
