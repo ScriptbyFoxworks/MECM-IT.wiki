@@ -148,3 +148,12 @@ Clear-CMApplicationRepairCmd -CMApplicationName 'CMTrace' -Verbose
 
 ![Clear-CMApplicationRepairCmd-1](https://user-images.githubusercontent.com/79326367/109305416-f6917c80-783d-11eb-9d67-96f56397545e.PNG)
 
+## **Get-CMScriptResult.ps1**
+
+This Function will get the Result of RunScript-Operation. 
+   $ScriptResults = Get-CMScriptResult -OperationID 16836564 -Verbose -DebugMode
+   $ScriptResults | Out-GridView
+
+![Get-CMScriptResult-1](https://user-images.githubusercontent.com/79326367/109322523-b25ca700-7852-11eb-9eb2-62c9f2f8ccf2.PNG)
+![Get-CMScriptResult-2](https://user-images.githubusercontent.com/79326367/109322538-b5579780-7852-11eb-8310-feb2f9ed3da1.PNG)
+
