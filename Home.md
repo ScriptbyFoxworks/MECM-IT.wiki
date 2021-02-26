@@ -157,3 +157,11 @@ This Function will get the Result of RunScript-Operation.
 ![Get-CMScriptResult-1](https://user-images.githubusercontent.com/79326367/109322523-b25ca700-7852-11eb-9eb2-62c9f2f8ccf2.PNG)
 ![Get-CMScriptResult-2](https://user-images.githubusercontent.com/79326367/109322538-b5579780-7852-11eb-8310-feb2f9ed3da1.PNG)
 
+## **Start-CMSoftwareUpdates**
+
+This Function will trigger the ClientSDK to install Updates (including FeatureUpdates) which are assigned/deployed to this System. Can be used with RunScript-Feature. There is no dependency on the Deployment-Configuration (Hidden). You can watch the initiation and progress in the UpdatesDeployment.log and WUAHandler.log of the MECM-Client. 
+
+ Start-CMSoftwareUpdates -Verbose 
+
+![Start-CMSoftwareUpdates-1](https://user-images.githubusercontent.com/79326367/109323663-00be7580-7854-11eb-9173-af76dfb19d40.PNG)
+
