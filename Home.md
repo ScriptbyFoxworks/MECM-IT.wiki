@@ -125,3 +125,11 @@ To execute the Function the ConfigMgr-CmdLet-Binary must be loaded & PSDrive set
 ![Set-DeploymentTypeRebootBehavior-1](https://user-images.githubusercontent.com/79326367/109289364-6431ae80-7826-11eb-8d1b-13735a28fcda.PNG)
 ![Set-DeploymentTypeRebootBehavior-2](https://user-images.githubusercontent.com/79326367/109289376-672c9f00-7826-11eb-8952-5dcb92d27961.PNG)
 
+
+## **Set-DeploymentTypeLogonRequirement.ps1**
+
+Another example how you can modify the Serialized Object.  This Function will change for one specific or all DeploymentTypess of an Application the RequiresLogon-Property (True/False/Null). ValidationSet: "Only when a User is Logged On","Only when no user is Logged On","Whether or not User is Logged On"
+
+![Set-DeploymentTypeLogonRequirement-1](https://user-images.githubusercontent.com/79326367/109290252-aa3b4200-7827-11eb-99fc-b4c5afee3601.PNG)
+![Set-DeploymentTypeLogonRequirement-2](https://user-images.githubusercontent.com/79326367/109290266-adcec900-7827-11eb-8fb2-b78652561e9c.PNG)
+
