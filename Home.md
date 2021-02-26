@@ -117,6 +117,11 @@ Simple Help Function to get the ObjectName of a SID
 
 ![Translate-SID-1](https://user-images.githubusercontent.com/79326367/109277521-bddeac80-7817-11eb-80f7-4b73ff196297.PNG)
 
+## **Set-DeploymentTypeRebootBehavior.ps1**
+   
+This Function will change for one specific or all Deployments of an Application the PostInstallRebootBehavior
+To execute the Function the ConfigMgr-CmdLet-Binary must be loaded & PSDrive set already. The Behavior is based on a Validationset: ("BasedOnExitCode","ForceLogOff","ForceReboot","NoAction","ProgramReboot")
 
-
+![Set-DeploymentTypeRebootBehavior-1](https://user-images.githubusercontent.com/79326367/109289364-6431ae80-7826-11eb-8d1b-13735a28fcda.PNG)
+![Set-DeploymentTypeRebootBehavior-2](https://user-images.githubusercontent.com/79326367/109289376-672c9f00-7826-11eb-8952-5dcb92d27961.PNG)
 
