@@ -111,6 +111,12 @@ This little Function is using the system.security.accesscontrol.filesecurity Obj
 
 ![Set-FileACLPerm-1](https://user-images.githubusercontent.com/79326367/109276630-8ae7e900-7816-11eb-94fa-893484ed49f1.PNG)
 
+## **Translate-SID**
+
+Simple Help Function to get the ObjectName of a SID
+
+![Translate-SID-1](https://user-images.githubusercontent.com/79326367/109277521-bddeac80-7817-11eb-80f7-4b73ff196297.PNG)
+
 
 
 
